@@ -1,0 +1,8 @@
+directories:
+  output: dist
+  buildResources: build
+appId: com.yourname.rediscommanderui
+mac:
+  category: public.app-category.developer-tools
+files: []
+electronVersion: 32.3.3

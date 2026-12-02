@@ -1,0 +1,20 @@
+{
+    "name": "redis-commander-ui",
+    "version": "1.0.0",
+    "description": "Single-window macOS app that runs redis-commander and shows it.",
+    "main": "main.js",
+    "scripts": {
+        "start": "electron .",
+        "dist": "electron-builder --mac"
+    },
+    "build": {
+        "appId": "com.yourname.rediscommanderui",
+        "mac": {
+            "category": "public.app-category.developer-tools"
+        }
+    },
+    "devDependencies": {
+        "electron": "^32.0.0",
+        "electron-builder": "^24.0.0"
+    }
+}
